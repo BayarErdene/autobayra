@@ -1,0 +1,17 @@
+// override bulma button
+.button.is-primary {
+  background-color: $orange;
+  border-color: $orange;
+  color: #fff;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+.button.is-primary:hover {
+  background-color: $orangeDark;
+  border-color: $orangeDark;
+  color: #fff;
+  transform: translateY(-1px);
+}
+.button.is-light {
+  font-weight: 600;
+}

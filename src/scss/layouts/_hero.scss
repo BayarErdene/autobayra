@@ -1,0 +1,63 @@
+// Дэвсгэр: ../img/hero-car.svg (машины зураг) дээр харанхуй gradient давхарлана.
+.app-hero {
+  position: relative;
+  color: #fff;
+  // Зүүн талд (текст) харанхуй, баруун талд (машин) тод харагдана.
+  background:
+    linear-gradient(90deg, rgba($navy, 0.9) 0%, rgba($navy, 0.62) 42%, rgba($navy, 0.08) 100%),
+    linear-gradient(180deg, rgba($navy, 0.35) 0%, rgba($navy, 0) 35%),
+    url("../img/hero-car.svg") center bottom / cover no-repeat;
+}
+@media screen and (max-width: 768px) {
+  .app-hero {
+    background:
+      linear-gradient(180deg, rgba($navy, 0.82) 0%, rgba($navy, 0.7) 100%),
+      url("../img/hero-car.svg") 75% center / cover no-repeat;
+  }
+}
+.app-hero.is-large {
+  min-height: 78vh;
+  display: flex;
+  align-items: center;
+  padding: 4rem 0;
+}
+.app-hero.is-small {
+  padding: 4rem 0 3.5rem;
+  background-position: center, center, center 61%; // богино hero дээр машин бүтнээрээ харагдана
+}
+.app-hero-content {
+  max-width: 46rem;
+}
+.app-badge {
+  display: inline-block;
+  padding: 0.3rem 0.9rem;
+  margin-bottom: 1.2rem;
+  border-radius: 999px;
+  background: rgba($orange, 0.18);
+  border: 1px solid rgba($orange, 0.6);
+  color: #ffb27d;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.4px;
+}
+.app-hero-title {
+  font-size: clamp(2rem, 5vw, 3.4rem);
+  font-weight: 800;
+  line-height: 1.15;
+  margin-bottom: 1rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+.app-hero.is-small .app-hero-title {
+  font-size: clamp(1.8rem, 4vw, 2.6rem);
+}
+.app-hero-subtitle {
+  font-size: 1.15rem;
+  color: #e2e8f0;
+  line-height: 1.6;
+}
+.app-hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem;
+  margin-top: 1.8rem;
+}

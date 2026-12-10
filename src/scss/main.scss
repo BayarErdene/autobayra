@@ -1,0 +1,37 @@
+@use "sass:color";
+
+// ---------- хувьсагч ----------
+$orange: #ff6b1a;
+$orangeDark: color.scale($orange, $lightness: -12%);
+$navy: #0b1220;
+$navy2: #14213d;
+$soft: #f4f6fb;
+$muted: #64748b;
+$text: #1e293b;
+
+@import "../../node_modules/bulma/bulma";
+
+:root {
+  --bulma-primary-h: 21deg;
+  --bulma-primary-s: 100%;
+  --bulma-primary-l: 55%;
+  --bulma-body-font-size: 1rem;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+body {
+  background: $soft;
+  color: $text;
+}
+#app {
+  min-height: 70vh;
+}
+
+@import "./components/buttons";
+@import "./components/navbar";
+@import "./layouts/hero";
+@import "./components/cards";
+@import "./components/steps";
+@import "./components/footer";
