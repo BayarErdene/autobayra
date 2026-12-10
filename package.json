@@ -1,0 +1,18 @@
+{
+  "name": "autobayra",
+  "version": "1.0.0",
+  "description": "AutoBayra - Машин захиалах, засварын газартай холбох, түрээслэх Single Page Application",
+  "private": true,
+  "scripts": {
+    "sass": "sass --watch src/scss/main.scss src/css/main.css",
+    "build:css": "sass src/scss/main.scss src/css/main.css --no-source-map",
+    "start": "http-server src -p 8080 -c-1"
+  },
+  "license": "ISC",
+  "devDependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bulma": "^1.0.4",
+    "http-server": "^14.1.1",
+    "sass": "^1.109.0"
+  }
+}
