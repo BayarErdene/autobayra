@@ -1,0 +1,34 @@
+import { t, tList } from "../i18n/i18n.js";
+import { renderHero } from "../layouts/heroLayout.js";
+import { renderPageLayout, renderSectionTitle } from "../layouts/pageLayout.js";
+import { renderInfoCard } from "../components/featureCard.js";
+import { renderSteps } from "../components/stepList.js";
+import { renderNote } from "../components/noteBox.js";
+
+export function renderRepairPage() {
+  const app = document.getElementById("app");
+
+  const hero = renderHero({
+    badge: t("repair.eyebrow"),
+    title: t("repair.title"),
+    subtitle: t("repair.subtitle"),
+  });
+
+  const typeCards = tList("repair.types")
+    .map((item) => `<div class="column is-4">${renderInfoCard(item)}</div>`)
+    .join("");
+
+  const content = `
+    ${renderSectionTitle(t("repair.typesTitle"))}
+    <div class="columns is-multiline">${typeCards}</div>
+
+    <div class="app-block">
+      ${renderSectionTitle(t("repair.stepsTitle"))}
+      ${renderSteps(tList("repair.steps"))}
+    </div>
+
+    ${renderNote(t("repair.note"))}
+  `;
+
+  app.innerHTML = renderPageLayout({ id: "repair", header: hero, content });
+}
