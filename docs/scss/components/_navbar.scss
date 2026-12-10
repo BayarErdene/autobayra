@@ -1,0 +1,72 @@
+// top navbar
+.app-sticky {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+.app-shadow {
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.35);
+}
+.app-navbar.navbar {
+  background: $navy;
+  min-height: 4rem;
+}
+.app-navbar .navbar-item,
+.app-navbar .navbar-link {
+  color: #e2e8f0;
+  display: flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-weight: 600;
+}
+.app-navbar a.navbar-item:hover,
+.app-navbar a.navbar-item:focus {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+// Идэвхтэй цэс (router.js дотор is-active класс тавина)
+.app-navbar .navbar-item.is-active,
+.app-navbar a.navbar-item.is-active:hover {
+  background: transparent;
+  color: $orange;
+  box-shadow: inset 0 -3px 0 $orange;
+}
+.app-navbar .navbar-item .icon {
+  color: $orange;
+}
+.app-logo-text {
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: 0.5px;
+  color: #fff;
+  span {
+    color: $orange;
+  }
+}
+.navbar-brand .app-logo:hover,
+.navbar-brand .app-logo:focus {
+  background: transparent;
+}
+.navbar-burger {
+  color: #fff;
+  height: 4rem;
+}
+// Цэсийг баруун тал руу зэрэгцүүлэх
+.app-top-navbar-right {
+  flex-grow: 1;
+  justify-content: flex-end;
+}
+.app-lang {
+  color: $orange !important;
+}
+// Mobile цэс
+@media screen and (max-width: 1023px) {
+  .app-navbar .navbar-menu {
+    background: $navy;
+    padding: 0.5rem 0 1rem;
+  }
+  .app-navbar .navbar-item.is-active,
+  .app-navbar a.navbar-item.is-active:hover {
+    box-shadow: inset 4px 0 0 $orange;
+  }
+}

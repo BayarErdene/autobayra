@@ -1,0 +1,151 @@
+.app-section-title {
+  margin-bottom: 1.5rem;
+  .title {
+    color: $navy;
+    margin-bottom: 0.3rem;
+    padding-left: 0.8rem;
+    border-left: 5px solid $orange;
+  }
+  .subtitle {
+    color: $muted;
+    margin-top: 0.3rem;
+  }
+}
+.app-block {
+  margin-top: 3rem;
+}
+
+// Үйлчилгээний карт
+.app-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.8rem;
+  box-shadow: 0 4px 18px rgba($navy, 0.08);
+  border-top: 4px solid $orange;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 10px 26px rgba($navy, 0.16);
+  }
+  .title {
+    color: $navy;
+    margin-bottom: 0.6rem;
+  }
+}
+.app-card-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 3.4rem;
+  height: 3.4rem;
+  margin-bottom: 1rem;
+  border-radius: 14px;
+  background: rgba($orange, 0.12);
+  color: $orange;
+  font-size: 1.4rem;
+}
+.app-card-text {
+  color: $muted;
+  line-height: 1.6;
+  flex-grow: 1;
+}
+.app-card-link {
+  margin-top: 1.2rem;
+  font-weight: 700;
+  color: $orange;
+  &:hover {
+    color: $orangeDark;
+  }
+  i {
+    margin-left: 0.3rem;
+    transition: transform 0.2s;
+  }
+  &:hover i {
+    transform: translateX(4px);
+  }
+}
+.app-cards {
+  margin-bottom: 0;
+}
+
+// Жижиг мэдээллийн карт
+.app-info-card {
+  display: flex;
+  gap: 1rem;
+  align-items: flex-start;
+  height: 100%;
+  background: #fff;
+  border-radius: 14px;
+  padding: 1.2rem 1.3rem;
+  box-shadow: 0 3px 12px rgba($navy, 0.07);
+}
+.app-info-icon {
+  flex-shrink: 0;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.8rem;
+  height: 2.8rem;
+  border-radius: 12px;
+  background: $navy;
+  color: $orange;
+  font-size: 1.15rem;
+}
+.app-info-title {
+  font-weight: 700;
+  color: $navy;
+  margin-bottom: 0.2rem;
+}
+.app-info-text {
+  color: $muted;
+  font-size: 0.95rem;
+}
+.app-tag {
+  background: $navy;
+  color: #fff;
+  .icon {
+    color: $orange;
+  }
+}
+.app-check-list {
+  margin-top: 1rem;
+  li {
+    padding: 0.25rem 0;
+    color: $text;
+  }
+  i {
+    color: $orange;
+    margin-right: 0.5rem;
+  }
+}
+.app-formula {
+  background: $navy;
+  color: #fff;
+  border-radius: 16px;
+  padding: 1.8rem;
+}
+.app-formula-main {
+  font-size: clamp(1.1rem, 2.4vw, 1.6rem);
+  font-weight: 800;
+  color: $orange;
+}
+.app-formula-text {
+  margin-top: 0.6rem;
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+.app-note {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 2.5rem;
+  padding: 1rem 1.2rem;
+  border-radius: 12px;
+  background: #fff7ed;
+  border: 1px dashed $orange;
+  color: #9a3412;
+  font-weight: 600;
+}
