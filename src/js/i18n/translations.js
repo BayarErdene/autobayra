@@ -96,7 +96,7 @@ export const translations = {
         "Өмнөд Солонгос",
         "Хятад"
       ],
-      "note": "Үнийн тооцоолуур дараагийн шатанд нэмэгдэнэ."
+      "note": "Үнийн тооцоо нь жишээ коэффициентээр бодогдсон. Бодит татварын тооцоо дараагийн шатанд нэмэгдэнэ."
     },
     "repair": {
       "eyebrow": "Үйлчилгээ 2",
@@ -154,7 +154,9 @@ export const translations = {
       "shopsTitle": "Засварын газрууд",
       "shopsSubtitle": "Засварын төрлөөр шүүж, тохирох газраа сонгоно уу.",
       "noShops": "Энэ төрлийн засварын газар олдсонгүй.",
-      "hours": "Ажиллах цаг"
+      "hours": "Ажиллах цаг",
+      "allServices": "Бүгд",
+      "book": "Цаг товлох"
     },
     "rental": {
       "eyebrow": "Үйлчилгээ 3",
@@ -205,7 +207,7 @@ export const translations = {
           "text": "Гэрээ хийж, машинаа хүлээн авна."
         }
       ],
-      "note": "Түрээсийн тооцоолуур дараагийн шатанд нэмэгдэнэ.",
+      "note": "Тооцоо нь жишээ тарифаар бодогдсон. Бодит тариф, захиалга дараагийн шатанд нэмэгдэнэ.",
       "fleetTitle": "Түрээсийн машинууд",
       "fleetSubtitle": "Өдөр, сарын тарифыг харьцуулна уу.",
       "table": {
@@ -232,6 +234,27 @@ export const translations = {
         "diesel": "Дизель",
         "hybrid": "Гибрид",
         "electric": "Цахилгаан"
+      },
+      "calcTitle": "Түрээсийн үнийн тооцоо",
+      "calc": {
+        "car": "Машин",
+        "plan": "Түрээсийн төрөл",
+        "day": "Өдрөөр",
+        "month": "Сараар",
+        "days": "Хоногийн тоо",
+        "months": "Сарын тоо",
+        "insurance": "Даатгал (+10%)",
+        "driver": "Жолооч авах",
+        "rate": "Тариф",
+        "period": "Хугацаа",
+        "base": "Үндсэн үнэ",
+        "insuranceFee": "Даатгалын хураамж",
+        "driverFee": "Жолоочийн хөлс",
+        "total": "Нийт үнэ",
+        "perDay": "хоног",
+        "perMonth": "сар",
+        "invalid": "Хугацааг зөв оруулна уу",
+        "demoNote": "Жишээ (demo) тарифаар бодогдсон."
       }
     },
     "notFound": {
@@ -249,7 +272,23 @@ export const translations = {
       "catalogSubtitle": "Гадаадаас захиалах боломжтой машинуудаас хайж, үнийн тооцоог харна уу.",
       "loading": "Ачаалж байна...",
       "loaded": "Нийт машин",
-      "loadError": "Өгөгдөл ачаалж чадсангүй."
+      "loadError": "Өгөгдөл ачаалж чадсангүй.",
+      "filters": "Шүүлтүүр",
+      "byName": "Машины нэрээр хайх",
+      "namePlaceholder": "Марк эсвэл загвар",
+      "searchButton": "Хайх",
+      "settings": "Мэдээллийн ангилал",
+      "byOrigin": "Улсаар хайх",
+      "categories": {
+        "specs": "Үндсэн үзүүлэлт",
+        "price": "Үнийн тооцоо"
+      },
+      "enterName": "Машины нэр оруулна уу.",
+      "tooShort": "Хамгийн багадаа 2 тэмдэгт оруулна уу.",
+      "noMatch": "Илэрц олдсонгүй.",
+      "selectCategory": "Мэдээллийн ангилал сонгоно уу.",
+      "resultCount": "Олдсон машин",
+      "demoNote": "Үнийн тооцоо нь жишээ (demo) коэффициентээр бодогдсон: гаалийн татвар 15%, үйлчилгээний хураамж 5%."
     },
     "districts": {
       "bayanzurkh": "Баянзүрх дүүрэг",
@@ -266,6 +305,20 @@ export const translations = {
       "body": "Кузов, будаг",
       "electrical": "Цахилгаан",
       "oil": "Тос, шүүлтүүр"
+    },
+    "table": {
+      "name": "Машин",
+      "origin": "Улс",
+      "body": "Төрөл",
+      "fuel": "Түлш",
+      "engine": "Хөдөлгүүр (см³)",
+      "transmission": "Хурдны хайрцаг",
+      "mileage": "Гүйлт (км)",
+      "carPrice": "Машины үнэ",
+      "shipping": "Тээвэр",
+      "customs": "Гаалийн татвар",
+      "serviceFee": "Үйлчилгээний хураамж",
+      "total": "Нийт (тооцоо)"
     }
   },
   "en": {
@@ -365,7 +418,7 @@ export const translations = {
         "South Korea",
         "China"
       ],
-      "note": "The price calculator will be added in the next stage."
+      "note": "The price estimate uses demo coefficients. Real tax calculation will be added in the next stage."
     },
     "repair": {
       "eyebrow": "Service 2",
@@ -423,7 +476,9 @@ export const translations = {
       "shopsTitle": "Repair shops",
       "shopsSubtitle": "Filter by repair type and choose a suitable shop.",
       "noShops": "No repair shop found for this type.",
-      "hours": "Opening hours"
+      "hours": "Opening hours",
+      "allServices": "All",
+      "book": "Book a time"
     },
     "rental": {
       "eyebrow": "Service 3",
@@ -474,7 +529,7 @@ export const translations = {
           "text": "Sign the contract and receive the car."
         }
       ],
-      "note": "The rental calculator will be added in the next stage.",
+      "note": "The estimate uses demo rates. Real rates and booking will be added in the next stage.",
       "fleetTitle": "Rental cars",
       "fleetSubtitle": "Compare daily and monthly rates.",
       "table": {
@@ -501,6 +556,27 @@ export const translations = {
         "diesel": "Diesel",
         "hybrid": "Hybrid",
         "electric": "Electric"
+      },
+      "calcTitle": "Rental price calculator",
+      "calc": {
+        "car": "Car",
+        "plan": "Rental plan",
+        "day": "By day",
+        "month": "By month",
+        "days": "Number of days",
+        "months": "Number of months",
+        "insurance": "Insurance (+10%)",
+        "driver": "Add a driver",
+        "rate": "Rate",
+        "period": "Period",
+        "base": "Base price",
+        "insuranceFee": "Insurance fee",
+        "driverFee": "Driver fee",
+        "total": "Total price",
+        "perDay": "day(s)",
+        "perMonth": "month(s)",
+        "invalid": "Please enter a valid period",
+        "demoNote": "Calculated with demo rates."
       }
     },
     "notFound": {
@@ -518,7 +594,23 @@ export const translations = {
       "catalogSubtitle": "Search cars you can order from abroad and see the price estimate.",
       "loading": "Loading...",
       "loaded": "Total cars",
-      "loadError": "Failed to load data."
+      "loadError": "Failed to load data.",
+      "filters": "Filters",
+      "byName": "Search by car name",
+      "namePlaceholder": "Make or model",
+      "searchButton": "Search",
+      "settings": "Information categories",
+      "byOrigin": "Search by origin",
+      "categories": {
+        "specs": "Specifications",
+        "price": "Price estimate"
+      },
+      "enterName": "Please enter a car name.",
+      "tooShort": "Please enter at least 2 characters.",
+      "noMatch": "No match found.",
+      "selectCategory": "Please select an information category.",
+      "resultCount": "Cars found",
+      "demoNote": "The estimate uses demo coefficients: customs duty 15%, service fee 5%."
     },
     "districts": {
       "bayanzurkh": "Bayanzurkh district",
@@ -535,6 +627,20 @@ export const translations = {
       "body": "Body & paint",
       "electrical": "Electrical",
       "oil": "Oil & filters"
+    },
+    "table": {
+      "name": "Car",
+      "origin": "Origin",
+      "body": "Body type",
+      "fuel": "Fuel",
+      "engine": "Engine (cc)",
+      "transmission": "Transmission",
+      "mileage": "Mileage (km)",
+      "carPrice": "Car price",
+      "shipping": "Shipping",
+      "customs": "Customs duty",
+      "serviceFee": "Service fee",
+      "total": "Total (estimate)"
     }
   }
 };

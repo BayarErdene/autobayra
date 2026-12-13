@@ -5,7 +5,12 @@ import { renderNotification } from "../layouts/notificationLayout.js";
 import { renderSteps } from "../components/stepList.js";
 import { renderNote } from "../components/noteBox.js";
 import { getCars } from "../services/dataService.js";
-import { carName } from "../fn/carInfo.js";
+import { renderSidebarLayout } from "../layouts/sidebarLayout.js";
+import { renderNameSidebar } from "../components/searchNameSidebar.js";
+import { renderSettingsSidebar } from "../components/searchSettingsSidebar.js";
+import { renderOriginListSidebar } from "../components/searchOriginListSidebar.js";
+import { bindSidebar, bindListToggle } from "../fn/sidebarEvents.js";
+import { buildOriginGroups, bindSearchEvents, renderDefaultResults } from "../fn/carSearchEvents.js";
 
 export async function renderOrderPage() {
   const app = document.getElementById("app");
@@ -40,11 +45,17 @@ export async function renderOrderPage() {
     const root = document.getElementById("catalogRoot");
     if (!root) return; // өгөгдөл ирэхэд хэрэглэгч өөр хуудас руу шилжсэн байж болно
 
-    root.innerHTML = `
-      <p>${t("search.loaded")}: <strong>${cars.length}</strong></p>
-      <ul class="app-simple-list">
-        ${cars.map((car) => `<li>${carName(car)} <small>(${car.car_id})</small></li>`).join("")}
-      </ul>`;
+    root.innerHTML =
+      renderSidebarLayout({
+        sidebar: renderNameSidebar() + renderSettingsSidebar() + renderOriginListSidebar(buildOriginGroups(cars)),
+        content: "",
+      })
+      ;
+    document.getElementById("resultTbl").innerHTML = renderDefaultResults(cars);
+
+    bindSidebar();
+    bindListToggle();
+    bindSearchEvents(cars);
   } catch (error) {
     console.error(error);
     const root = document.getElementById("catalogRoot");

@@ -6,7 +6,7 @@ import { renderInfoCard } from "../components/featureCard.js";
 import { renderSteps } from "../components/stepList.js";
 import { renderNote } from "../components/noteBox.js";
 import { getShops } from "../services/dataService.js";
-import { renderShopCards } from "../components/shopList.js";
+import { renderServiceChips, renderShopCards, bindShopFilter } from "../components/shopList.js";
 
 export async function renderRepairPage() {
   const app = document.getElementById("app");
@@ -27,6 +27,7 @@ export async function renderRepairPage() {
 
     <div class="app-block">
       ${renderSectionTitle(t("repair.shopsTitle"), t("repair.shopsSubtitle"))}
+      <div id="shopChips">${renderServiceChips("all")}</div>
       <div id="shopList">${renderNotification(t("search.loading"), "info")}</div>
     </div>
 
@@ -46,6 +47,7 @@ export async function renderRepairPage() {
     if (!listBox) return;
 
     listBox.innerHTML = renderShopCards(shops, "all");
+    bindShopFilter(shops);
   } catch (error) {
     console.error(error);
     const listBox = document.getElementById("shopList");

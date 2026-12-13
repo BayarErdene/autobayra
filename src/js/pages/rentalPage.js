@@ -6,6 +6,7 @@ import { renderSteps } from "../components/stepList.js";
 import { renderNote } from "../components/noteBox.js";
 import { renderRentalFleet } from "../components/rentalFleet.js";
 import { getRentals } from "../services/dataService.js";
+import { renderRentalCalculator, bindRentalCalculator } from "../components/rentalCalculator.js";
 
 export async function renderRentalPage() {
   const app = document.getElementById("app");
@@ -19,6 +20,11 @@ export async function renderRentalPage() {
   const content = `
     ${renderSectionTitle(t("rental.fleetTitle"), t("rental.fleetSubtitle"))}
     <div id="rentalFleet">${renderNotification(t("search.loading"), "info")}</div>
+
+    <div class="app-block">
+      ${renderSectionTitle(t("rental.calcTitle"), t("rental.formula"))}
+      <div id="rentalCalc">${renderNotification(t("search.loading"), "info")}</div>
+    </div>
 
     <div class="app-block">
       ${renderSectionTitle(t("rental.stepsTitle"))}
@@ -36,6 +42,8 @@ export async function renderRentalPage() {
     if (!fleetBox) return;
 
     fleetBox.innerHTML = renderRentalFleet(rentals);
+    document.getElementById("rentalCalc").innerHTML = renderRentalCalculator(rentals);
+    bindRentalCalculator(rentals);
   } catch (error) {
     console.error(error);
     const fleetBox = document.getElementById("rentalFleet");
