@@ -1,0 +1,56 @@
+// Машины зургийн modal slideshow (2.8)
+.app-image-modal {
+  z-index: 1200; // sticky navbar (1000)-ийн дээгүүр гарна
+  .modal-card {
+    width: min(820px, 94vw);
+  }
+  .modal-card-head,
+  .modal-card-foot {
+    background: #fff;
+  }
+  .modal-card-foot {
+    justify-content: center;
+    gap: 1rem;
+  }
+  .modal-card-body {
+    padding: 0.8rem;
+    background: #0f172a;
+  }
+}
+.app-image-stage {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  border-radius: 8px;
+  img {
+    max-width: 100%;
+    max-height: 62vh;
+    user-select: none;
+    transition: transform 0.08s linear;
+  }
+}
+.app-image-stage:fullscreen {
+  width: 100vw;
+  height: 100vh;
+  img {
+    max-height: 100vh;
+  }
+}
+.app-image-hint {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+.app-image-counter {
+  min-width: 4rem;
+  text-align: center;
+  font-weight: 700;
+}
+.open-image-btn {
+  cursor: pointer;
+  border: none;
+}
