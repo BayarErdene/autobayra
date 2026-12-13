@@ -4,7 +4,7 @@ export const DATA_MODE = "local";
 
 export const DATA_URLS = {
   local: {
-    cars: "./data/cars.json",
+    cars: "./data/carsEnMn.json", // 2.9: { en, mn } бүтэцтэй машины өгөгдөл
     shops: "./data/shops.json",
     rentals: "./data/rentals.json",
     images: "./data/images.json",

@@ -31,3 +31,14 @@ export function toggleLanguage() {
   setLanguage(next);
   return next;
 }
+
+// 2.9: { en, mn } бүтэцтэй утгаас сонгосон хэлний утгыг авна.
+//  - { en: "Japan", mn: "Япон" } -> одоогийн хэлээр
+//  - хоосон бол fallback; энгийн утга (тоо, текст) бол өөрийг нь буцаана
+export function getLocalizedValue(value, fallback = "") {
+  if (value === null || value === undefined) return fallback;
+  if (typeof value === "object" && !Array.isArray(value) && ("en" in value || "mn" in value)) {
+    return value[getCurrentLanguage()] || value.en || value.mn || fallback;
+  }
+  return value;
+}

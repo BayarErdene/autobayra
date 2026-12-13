@@ -1,10 +1,13 @@
-// 2.7–2.8: өгөгдөл энгийн текст
-export const local = (value) => value;
+import { getLocalizedValue } from "../i18n/i18n.js";
 
+// 2.9: өгөгдөл { en, mn } бүтэцтэй тул сонгосон хэлний утгыг авна.
+export const local = (value) => getLocalizedValue(value);
+
+// Хайлтыг хоёр хэлээр хийнэ (Англи, Монгол нэрийн аль алинаар нь олдоно)
 export function carSearchText(car) {
-  return `${car.brand} ${car.model}`.toLowerCase();
+  return [car.brand.en, car.brand.mn, car.model.en, car.model.mn].join(" ").toLowerCase();
 }
-export const originKey = (car) => car.origin;
+export const originKey = (car) => car.origin.en;
 
 // "Toyota Prius 2018"
 export function carName(car) {
