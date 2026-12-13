@@ -1,0 +1,68 @@
+[
+  {
+    "rental_id": "R-01",
+    "brand": "Toyota",
+    "model": "Prius",
+    "class": "economy",
+    "seats": 5,
+    "transmission": "automatic",
+    "fuel": "hybrid",
+    "daily_price_mnt": 110000,
+    "monthly_price_mnt": 2700000
+  },
+  {
+    "rental_id": "R-02",
+    "brand": "Hyundai",
+    "model": "Elantra",
+    "class": "economy",
+    "seats": 5,
+    "transmission": "automatic",
+    "fuel": "petrol",
+    "daily_price_mnt": 100000,
+    "monthly_price_mnt": 2500000
+  },
+  {
+    "rental_id": "R-03",
+    "brand": "Toyota",
+    "model": "Land Cruiser Prado",
+    "class": "suv",
+    "seats": 7,
+    "transmission": "automatic",
+    "fuel": "diesel",
+    "daily_price_mnt": 280000,
+    "monthly_price_mnt": 6800000
+  },
+  {
+    "rental_id": "R-04",
+    "brand": "Nissan",
+    "model": "X-Trail",
+    "class": "suv",
+    "seats": 5,
+    "transmission": "automatic",
+    "fuel": "petrol",
+    "daily_price_mnt": 170000,
+    "monthly_price_mnt": 4200000
+  },
+  {
+    "rental_id": "R-05",
+    "brand": "Toyota",
+    "model": "Hilux",
+    "class": "pickup",
+    "seats": 5,
+    "transmission": "manual",
+    "fuel": "diesel",
+    "daily_price_mnt": 220000,
+    "monthly_price_mnt": 5400000
+  },
+  {
+    "rental_id": "R-06",
+    "brand": "Toyota",
+    "model": "Alphard",
+    "class": "minivan",
+    "seats": 7,
+    "transmission": "automatic",
+    "fuel": "petrol",
+    "daily_price_mnt": 300000,
+    "monthly_price_mnt": 7200000
+  }
+]

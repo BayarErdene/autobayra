@@ -1,0 +1,20 @@
+// Өгөгдлийн эх сурвалж.
+// "local" — src/data/*.json файлаас, "api" — дараа нь жинхэнэ сервер (API)-ээс авна.
+export const DATA_MODE = "local";
+
+export const DATA_URLS = {
+  local: {
+    cars: "./data/cars.json",
+    shops: "./data/shops.json",
+    rentals: "./data/rentals.json",
+  },
+  api: {
+    cars: "/api/cars",
+    shops: "/api/shops",
+    rentals: "/api/rentals",
+  },
+};
+
+// Хайлтын тохиргоо
+export const DEFAULT_RESULT_COUNT = 4; // анхны харагдацад гаргах машины тоо
+export const MIN_SEARCH_LENGTH = 2; // хайх үгийн хамгийн бага урт

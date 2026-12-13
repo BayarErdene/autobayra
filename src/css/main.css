@@ -23032,3 +23032,60 @@ body {
   font-size: 0.85rem;
   color: #94a3b8;
 }
+
+.app-table-block {
+  margin-bottom: 2rem;
+}
+
+.app-table-title {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #0b1220;
+  margin-bottom: 0.7rem;
+  padding-left: 0.7rem;
+  border-left: 4px solid #ff6b1a;
+}
+
+.app-table-wrap {
+  overflow-x: auto;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(11, 18, 32, 0.07);
+}
+.app-table-wrap .table {
+  margin: 0;
+  background: transparent;
+}
+.app-table-wrap .table thead th {
+  background: #0b1220;
+  color: #fff;
+  border: none;
+  white-space: nowrap;
+  font-weight: 700;
+}
+.app-table-wrap .table td {
+  vertical-align: middle;
+  white-space: nowrap;
+}
+
+.app-simple-list {
+  list-style: disc;
+  padding-left: 1.4rem;
+}
+.app-simple-list li {
+  padding: 0.2rem 0;
+}
+
+.app-result-count {
+  margin-bottom: 1rem;
+  color: #64748b;
+}
+
+.app-demo-note {
+  margin: -1rem 0 2rem;
+  font-size: 0.85rem;
+  color: #64748b;
+}
+.app-demo-note i {
+  color: #ff6b1a;
+}
