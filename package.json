@@ -6,7 +6,8 @@
   "scripts": {
     "sass": "sass --watch src/scss/main.scss src/css/main.css",
     "build:css": "sass src/scss/main.scss src/css/main.css --no-source-map",
-    "start": "http-server src -p 8080 -c-1"
+    "start": "http-server src -p 8080 -c-1",
+    "generate:images": "node src/tools/generate-images-json.mjs"
   },
   "license": "ISC",
   "devDependencies": {

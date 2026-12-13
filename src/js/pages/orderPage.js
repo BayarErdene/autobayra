@@ -11,6 +11,8 @@ import { renderSettingsSidebar } from "../components/searchSettingsSidebar.js";
 import { renderOriginListSidebar } from "../components/searchOriginListSidebar.js";
 import { bindSidebar, bindListToggle } from "../fn/sidebarEvents.js";
 import { buildOriginGroups, bindSearchEvents, renderDefaultResults } from "../fn/carSearchEvents.js";
+import { loadImages } from "../services/imageService.js";
+import { renderImageModal, bindImageModalEvents } from "../components/imageModal.js";
 
 export async function renderOrderPage() {
   const app = document.getElementById("app");
@@ -42,6 +44,7 @@ export async function renderOrderPage() {
 
   try {
     const cars = await getCars();
+    await loadImages();
     const root = document.getElementById("catalogRoot");
     if (!root) return; // өгөгдөл ирэхэд хэрэглэгч өөр хуудас руу шилжсэн байж болно
 
@@ -50,12 +53,14 @@ export async function renderOrderPage() {
         sidebar: renderNameSidebar() + renderSettingsSidebar() + renderOriginListSidebar(buildOriginGroups(cars)),
         content: "",
       })
+      + renderImageModal()
       ;
     document.getElementById("resultTbl").innerHTML = renderDefaultResults(cars);
 
     bindSidebar();
     bindListToggle();
     bindSearchEvents(cars);
+    bindImageModalEvents();
   } catch (error) {
     console.error(error);
     const root = document.getElementById("catalogRoot");

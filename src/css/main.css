@@ -23327,3 +23327,64 @@ body {
 .app-calc-error {
   color: #fecaca;
 }
+
+.app-image-modal {
+  z-index: 1200;
+}
+.app-image-modal .modal-card {
+  width: min(820px, 94vw);
+}
+.app-image-modal .modal-card-head,
+.app-image-modal .modal-card-foot {
+  background: #fff;
+}
+.app-image-modal .modal-card-foot {
+  justify-content: center;
+  gap: 1rem;
+}
+.app-image-modal .modal-card-body {
+  padding: 0.8rem;
+  background: #0f172a;
+}
+
+.app-image-stage {
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #0f172a;
+  border-radius: 8px;
+}
+.app-image-stage img {
+  max-width: 100%;
+  max-height: 62vh;
+  user-select: none;
+  transition: transform 0.08s linear;
+}
+
+.app-image-stage:fullscreen {
+  width: 100vw;
+  height: 100vh;
+}
+.app-image-stage:fullscreen img {
+  max-height: 100vh;
+}
+
+.app-image-hint {
+  margin-top: 0.5rem;
+  text-align: center;
+  font-size: 0.8rem;
+  color: #94a3b8;
+}
+
+.app-image-counter {
+  min-width: 4rem;
+  text-align: center;
+  font-weight: 700;
+}
+
+.open-image-btn {
+  cursor: pointer;
+  border: none;
+}

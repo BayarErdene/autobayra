@@ -7,11 +7,13 @@ export const DATA_URLS = {
     cars: "./data/cars.json",
     shops: "./data/shops.json",
     rentals: "./data/rentals.json",
+    images: "./data/images.json",
   },
   api: {
     cars: "/api/cars",
     shops: "/api/shops",
     rentals: "/api/rentals",
+    images: "/api/images",
   },
 };
 

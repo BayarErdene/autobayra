@@ -4,6 +4,7 @@ import { t } from "../i18n/i18n.js";
 export const categoryGroups = [
   { key: "specs", labelKey: "search.categories.specs", checked: true },
   { key: "price", labelKey: "search.categories.price", checked: true },
+  { key: "images", labelKey: "search.categories.images", checked: false },
 ];
 
 export function renderSettingsSidebar() {

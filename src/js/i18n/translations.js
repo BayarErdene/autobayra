@@ -281,7 +281,8 @@ export const translations = {
       "byOrigin": "Улсаар хайх",
       "categories": {
         "specs": "Үндсэн үзүүлэлт",
-        "price": "Үнийн тооцоо"
+        "price": "Үнийн тооцоо",
+        "images": "Зураг"
       },
       "enterName": "Машины нэр оруулна уу.",
       "tooShort": "Хамгийн багадаа 2 тэмдэгт оруулна уу.",
@@ -318,7 +319,15 @@ export const translations = {
       "shipping": "Тээвэр",
       "customs": "Гаалийн татвар",
       "serviceFee": "Үйлчилгээний хураамж",
-      "total": "Нийт (тооцоо)"
+      "total": "Нийт (тооцоо)",
+      "images": "Зургийн тоо"
+    },
+    "images": {
+      "fullscreen": "Бүтэн дэлгэц",
+      "close": "Хаах",
+      "prev": "Өмнөх",
+      "next": "Дараах",
+      "zoomHint": "Хулганы дугуйгаар томруулж, чирж зөөнө. Давхар товшвол анхны хэмжээ."
     }
   },
   "en": {
@@ -603,7 +612,8 @@ export const translations = {
       "byOrigin": "Search by origin",
       "categories": {
         "specs": "Specifications",
-        "price": "Price estimate"
+        "price": "Price estimate",
+        "images": "Images"
       },
       "enterName": "Please enter a car name.",
       "tooShort": "Please enter at least 2 characters.",
@@ -640,7 +650,15 @@ export const translations = {
       "shipping": "Shipping",
       "customs": "Customs duty",
       "serviceFee": "Service fee",
-      "total": "Total (estimate)"
+      "total": "Total (estimate)",
+      "images": "Number of images"
+    },
+    "images": {
+      "fullscreen": "Fullscreen",
+      "close": "Close",
+      "prev": "Previous",
+      "next": "Next",
+      "zoomHint": "Scroll to zoom, drag to move. Double-click to reset."
     }
   }
 };
