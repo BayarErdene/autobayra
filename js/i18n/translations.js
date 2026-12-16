@@ -96,7 +96,7 @@ export const translations = {
         "Өмнөд Солонгос",
         "Хятад"
       ],
-      "note": "Үнийн тооцоо нь жишээ коэффициентээр бодогдсон. Бодит татварын тооцоо дараагийн шатанд нэмэгдэнэ."
+      "note": "Үнийн тооцоог харсны дараа «Захиалга илгээх» товчоор хүсэлт илгээнэ. Бичлэг таны төхөөрөмжид хадгалагдана."
     },
     "repair": {
       "eyebrow": "Үйлчилгээ 2",
@@ -150,13 +150,14 @@ export const translations = {
           "text": "Тохирох өдөр, цагаа сонгоод баталгаажуулна."
         }
       ],
-      "note": "Цаг товлох боломж дараагийн шатанд нэмэгдэнэ.",
+      "note": "Засварын газрын карт дээрх «Цаг товлох» товчоор цаг захиална. Газрын зураг доор харагдана.",
       "shopsTitle": "Засварын газрууд",
       "shopsSubtitle": "Засварын төрлөөр шүүж, тохирох газраа сонгоно уу.",
       "noShops": "Энэ төрлийн засварын газар олдсонгүй.",
       "hours": "Ажиллах цаг",
       "allServices": "Бүгд",
-      "book": "Цаг товлох"
+      "book": "Цаг товлох",
+      "openMap": "Газрын зураг нээх"
     },
     "rental": {
       "eyebrow": "Үйлчилгээ 3",
@@ -207,7 +208,7 @@ export const translations = {
           "text": "Гэрээ хийж, машинаа хүлээн авна."
         }
       ],
-      "note": "Тооцоо нь жишээ тарифаар бодогдсон. Бодит тариф, захиалга дараагийн шатанд нэмэгдэнэ.",
+      "note": "Үнийн тооцооны дараа «Түрээс захиалах» товчоор хүсэлт илгээнэ. Бичлэг таны төхөөрөмжид хадгалагдана.",
       "fleetTitle": "Түрээсийн машинууд",
       "fleetSubtitle": "Өдөр, сарын тарифыг харьцуулна уу.",
       "table": {
@@ -254,7 +255,7 @@ export const translations = {
         "perDay": "хоног",
         "perMonth": "сар",
         "invalid": "Хугацааг зөв оруулна уу",
-        "demoNote": "Жишээ (demo) тарифаар бодогдсон."
+        "demoNote": "Тариф + даатгал (+10%) + жолооч. Тооцооны дараа түрээс захиалж болно."
       }
     },
     "notFound": {
@@ -289,7 +290,7 @@ export const translations = {
       "noMatch": "Илэрц олдсонгүй.",
       "selectCategory": "Мэдээллийн ангилал сонгоно уу.",
       "resultCount": "Олдсон машин",
-      "demoNote": "Үнийн тооцоо нь жишээ (demo) коэффициентээр бодогдсон: гаалийн татвар 15%, үйлчилгээний хураамж 5%."
+      "demoNote": "Тооцоо: гаалийн татвар 15%, үйлчилгээний хураамж 5%, тээвэр улсаар тогтмол. Захиалгын хүсэлт илгээж болно."
     },
     "districts": {
       "bayanzurkh": "Баянзүрх дүүрэг",
@@ -320,7 +321,8 @@ export const translations = {
       "customs": "Гаалийн татвар",
       "serviceFee": "Үйлчилгээний хураамж",
       "total": "Нийт (тооцоо)",
-      "images": "Зургийн тоо"
+      "images": "Зургийн тоо",
+      "action": "Үйлдэл"
     },
     "images": {
       "fullscreen": "Бүтэн дэлгэц",
@@ -328,6 +330,34 @@ export const translations = {
       "prev": "Өмнөх",
       "next": "Дараах",
       "zoomHint": "Хулганы дугуйгаар томруулж, чирж зөөнө. Давхар товшвол анхны хэмжээ."
+    },
+    "booking": {
+      "name": "Нэр",
+      "namePlaceholder": "Таны нэр",
+      "phone": "Утас",
+      "email": "И-мэйл",
+      "carInfo": "Машины мэдээлэл",
+      "carInfoPlaceholder": "Марк, загвар, улсын дугаар",
+      "service": "Засварын төрөл",
+      "date": "Огноо",
+      "time": "Цаг",
+      "note": "Тэмдэглэл",
+      "notePlaceholder": "Нэмэлт мэдээлэл (заавал биш)",
+      "orderNotePlaceholder": "Хүргэлт, төсөв гэх мэт",
+      "startDate": "Эхлэх өдөр",
+      "cancel": "Болих",
+      "confirm": "Баталгаажуулах",
+      "close": "Хаах",
+      "successTitle": "Амжилттай",
+      "ref": "Дугаар",
+      "repairSuccess": "Цаг амжилттай товлогдлоо.",
+      "orderSuccess": "Захиалгын хүсэлт илгээгдлээ.",
+      "rentalSuccess": "Түрээсийн хүсэлт илгээгдлээ.",
+      "orderTitle": "Машин захиалах хүсэлт",
+      "rentalTitle": "Түрээс захиалах",
+      "requestOrder": "Захиалга илгээх",
+      "submitOrder": "Хүсэлт илгээх",
+      "submitRental": "Түрээс захиалах"
     }
   },
   "en": {
@@ -427,7 +457,7 @@ export const translations = {
         "South Korea",
         "China"
       ],
-      "note": "The price estimate uses demo coefficients. Real tax calculation will be added in the next stage."
+      "note": "After reviewing the estimate, submit a request with «Request order». Saved on your device."
     },
     "repair": {
       "eyebrow": "Service 2",
@@ -481,13 +511,14 @@ export const translations = {
           "text": "Pick a convenient day and time and confirm."
         }
       ],
-      "note": "Booking will be added in the next stage.",
+      "note": "Use «Book a time» on a shop card. Maps are shown under each shop.",
       "shopsTitle": "Repair shops",
       "shopsSubtitle": "Filter by repair type and choose a suitable shop.",
       "noShops": "No repair shop found for this type.",
       "hours": "Opening hours",
       "allServices": "All",
-      "book": "Book a time"
+      "book": "Book a time",
+      "openMap": "Open map"
     },
     "rental": {
       "eyebrow": "Service 3",
@@ -538,7 +569,7 @@ export const translations = {
           "text": "Sign the contract and receive the car."
         }
       ],
-      "note": "The estimate uses demo rates. Real rates and booking will be added in the next stage.",
+      "note": "After the price calculation, submit a rental request. Saved on your device.",
       "fleetTitle": "Rental cars",
       "fleetSubtitle": "Compare daily and monthly rates.",
       "table": {
@@ -585,7 +616,7 @@ export const translations = {
         "perDay": "day(s)",
         "perMonth": "month(s)",
         "invalid": "Please enter a valid period",
-        "demoNote": "Calculated with demo rates."
+        "demoNote": "Rate + insurance (+10%) + driver. You can request a rental after calculating."
       }
     },
     "notFound": {
@@ -620,7 +651,7 @@ export const translations = {
       "noMatch": "No match found.",
       "selectCategory": "Please select an information category.",
       "resultCount": "Cars found",
-      "demoNote": "The estimate uses demo coefficients: customs duty 15%, service fee 5%."
+      "demoNote": "Estimate: customs 15%, service fee 5%, fixed shipping by origin. You can submit an order request."
     },
     "districts": {
       "bayanzurkh": "Bayanzurkh district",
@@ -651,7 +682,8 @@ export const translations = {
       "customs": "Customs duty",
       "serviceFee": "Service fee",
       "total": "Total (estimate)",
-      "images": "Number of images"
+      "images": "Number of images",
+      "action": "Action"
     },
     "images": {
       "fullscreen": "Fullscreen",
@@ -659,6 +691,34 @@ export const translations = {
       "prev": "Previous",
       "next": "Next",
       "zoomHint": "Scroll to zoom, drag to move. Double-click to reset."
+    },
+    "booking": {
+      "name": "Name",
+      "namePlaceholder": "Your name",
+      "phone": "Phone",
+      "email": "Email",
+      "carInfo": "Car details",
+      "carInfoPlaceholder": "Make, model, plate number",
+      "service": "Service type",
+      "date": "Date",
+      "time": "Time",
+      "note": "Note",
+      "notePlaceholder": "Optional details",
+      "orderNotePlaceholder": "Delivery, budget, etc.",
+      "startDate": "Start date",
+      "cancel": "Cancel",
+      "confirm": "Confirm",
+      "close": "Close",
+      "successTitle": "Success",
+      "ref": "Reference",
+      "repairSuccess": "Appointment booked successfully.",
+      "orderSuccess": "Order request submitted.",
+      "rentalSuccess": "Rental request submitted.",
+      "orderTitle": "Car order request",
+      "rentalTitle": "Request rental",
+      "requestOrder": "Request order",
+      "submitOrder": "Submit request",
+      "submitRental": "Request rental"
     }
   },
   "ru": {
@@ -754,7 +814,7 @@ export const translations = {
         "South Korea",
         "China"
       ],
-      "note": "Цены ориентировочные. Окончательная стоимость зависит от курса, логистики и таможенных правил."
+      "note": "После расчёта отправьте заявку кнопкой «Отправить заказ». Запись сохраняется на устройстве."
     },
     "repair": {
       "eyebrow": "Услуга 2",
@@ -808,13 +868,14 @@ export const translations = {
           "text": "Укажите удобное время — мастерская подтвердит."
         }
       ],
-      "note": "Это демо-каталог. Реальная запись потребует подтверждения мастерской.",
+      "note": "Нажмите «Записаться» на карточке СТО. Карта отображается под каждой мастерской.",
       "shopsTitle": "Мастерские",
       "shopsSubtitle": "Выберите мастерскую по району и услугам",
       "noShops": "Мастерские не найдены",
       "hours": "Часы работы",
       "allServices": "Все услуги",
-      "book": "Записаться"
+      "book": "Записаться",
+      "openMap": "Открыть карту"
     },
     "rental": {
       "eyebrow": "Услуга 3",
@@ -861,7 +922,7 @@ export const translations = {
           "text": "Полный расчёт до подтверждения."
         }
       ],
-      "note": "Требуются водительские права и депозит. Условия зависят от класса авто.",
+      "note": "После расчёта отправьте заявку на аренду. Запись сохраняется на устройстве.",
       "fleetTitle": "Автопарк",
       "fleetSubtitle": "Выберите автомобиль для расчёта",
       "table": {
@@ -908,7 +969,7 @@ export const translations = {
         "perDay": "за день",
         "perMonth": "за месяц",
         "invalid": "Некорректные данные",
-        "demoNote": "Демо-расчёт. Окончательная цена подтверждается оператором."
+        "demoNote": "Ставка + страховка (+10%) + водитель. После расчёта можно оформить заявку."
       }
     },
     "notFound": {
@@ -936,14 +997,15 @@ export const translations = {
       "categories": {
         "specs": "Характеристики",
         "price": "Цена",
-        "images": "Фото"
+        "images": "Фото",
+      "action": "Действие"
       },
       "enterName": "Введите название",
       "tooShort": "Введите не менее 2 символов",
       "noMatch": "Ничего не найдено",
       "selectCategory": "Выберите категорию",
       "resultCount": "Найдено авто",
-      "demoNote": "Демо-данные для учебного проекта"
+      "demoNote": "Расчёт: таможня 15%, сервис 5%, доставка по стране. Можно отправить заявку."
     },
     "districts": {
       "bayanzurkh": "Bayanzurkh district",
@@ -974,7 +1036,8 @@ export const translations = {
       "customs": "Таможня",
       "serviceFee": "Сервисный сбор",
       "total": "Итого (оценка)",
-      "images": "Фото"
+      "images": "Фото",
+      "action": "Действие"
     },
     "images": {
       "fullscreen": "На весь экран",
@@ -982,6 +1045,34 @@ export const translations = {
       "prev": "Назад",
       "next": "Вперёд",
       "zoomHint": "Колесо — масштаб, перетаскивание — перемещение. Двойной клик — сброс."
+    },
+    "booking": {
+      "name": "Имя",
+      "namePlaceholder": "Ваше имя",
+      "phone": "Телефон",
+      "email": "Email",
+      "carInfo": "Автомобиль",
+      "carInfoPlaceholder": "Марка, модель, номер",
+      "service": "Тип услуги",
+      "date": "Дата",
+      "time": "Время",
+      "note": "Заметка",
+      "notePlaceholder": "Дополнительно (необязательно)",
+      "orderNotePlaceholder": "Доставка, бюджет и т.д.",
+      "startDate": "Дата начала",
+      "cancel": "Отмена",
+      "confirm": "Подтвердить",
+      "close": "Закрыть",
+      "successTitle": "Успешно",
+      "ref": "Номер",
+      "repairSuccess": "Запись на приём оформлена.",
+      "orderSuccess": "Заявка на заказ отправлена.",
+      "rentalSuccess": "Заявка на аренду отправлена.",
+      "orderTitle": "Заявка на заказ авто",
+      "rentalTitle": "Заявка на аренду",
+      "requestOrder": "Отправить заказ",
+      "submitOrder": "Отправить заявку",
+      "submitRental": "Оформить аренду"
     }
   }
 };

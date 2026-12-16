@@ -4,8 +4,8 @@ import { escapeHtml, formatMoney, formatNumber } from "../fn/format.js";
 import { carName, local } from "../fn/carInfo.js";
 import { estimateOrderPrice } from "../services/priceService.js";
 import { getImagesByCarId } from "../services/imageService.js";
+import { openOrderRequest } from "./bookingModal.js";
 
-// Сонгосон ангилал бүрт нэг хүснэгт үүсгэнэ.
 export function renderCarTables({ cars, categories }) {
   const blocks = [];
 
@@ -43,17 +43,18 @@ function renderSpecsTable(cars) {
   });
 }
 
-// Үнийн тооцоо: машины үнэ + тээвэр + гаалийн татвар + үйлчилгээний хураамж = нийт
 function renderPriceTable(cars) {
   const rows = cars.map((car) => {
     const price = estimateOrderPrice(car);
     return {
+      carId: car.car_id,
       name: carName(car),
       carPrice: formatMoney(price.carPrice),
       shipping: formatMoney(price.shipping),
       customs: formatMoney(price.customs),
       serviceFee: formatMoney(price.serviceFee),
       total: formatMoney(price.total),
+      totalNum: price.total,
     };
   });
 
@@ -67,13 +68,22 @@ function renderPriceTable(cars) {
         { key: "customs", label: t("table.customs"), numeric: true },
         { key: "serviceFee", label: t("table.serviceFee"), numeric: true },
         { key: "total", label: t("table.total"), numeric: true, render: (row) => `<strong>${escapeHtml(row.total)}</strong>` },
+        {
+          key: "action",
+          label: t("table.action"),
+          render: (row) =>
+            `<button type="button" class="button is-primary is-small order-request-btn"
+              data-carid="${escapeHtml(row.carId)}"
+              data-carname="${escapeHtml(row.name)}"
+              data-total="${escapeHtml(String(row.totalNum))}"
+              data-totallabel="${escapeHtml(row.total)}">${t("booking.requestOrder")}</button>`,
+        },
       ],
       rows,
     }) + `<p class="app-demo-note"><i class="fas fa-circle-info"></i> ${t("search.demoNote")}</p>`
   );
 }
 
-// Зураг: зургийн тоо дээр дарахад modal (slideshow) нээгдэнэ.
 function renderImagesTable(cars) {
   const rows = cars.map((car) => ({
     name: carName(car),
@@ -96,5 +106,16 @@ function renderImagesTable(cars) {
       },
     ],
     rows,
+  });
+}
+
+export function bindOrderRequestButtons() {
+  document.getElementById("resultTbl")?.addEventListener("click", (event) => {
+    const btn = event.target.closest(".order-request-btn");
+    if (!btn) return;
+    openOrderRequest(
+      { carId: btn.dataset.carid, name: btn.dataset.carname },
+      { total: Number(btn.dataset.total), totalLabel: btn.dataset.totallabel }
+    );
   });
 }

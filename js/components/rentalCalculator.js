@@ -1,6 +1,7 @@
 import { t } from "../i18n/i18n.js";
 import { escapeHtml, formatMoney } from "../fn/format.js";
 import { estimateRentalPrice } from "../services/priceService.js";
+import { openRentalRequest } from "./bookingModal.js";
 
 const MAX_DAYS = 365;
 const MAX_MONTHS = 24;
@@ -68,9 +69,11 @@ function updateRentalResult(rentals) {
     driver: document.getElementById("rentDriver").checked,
   });
   const unit = plan === "month" ? t("rental.calc.perMonth") : t("rental.calc.perDay");
+  const carName = `${rental.brand} ${rental.model}`;
+  const summary = `${price.quantity} ${unit} · ${formatMoney(price.total, "MNT")}`;
 
   result.innerHTML = `
-    <p class="app-calc-title">${escapeHtml(`${rental.brand} ${rental.model}`)}</p>
+    <p class="app-calc-title">${escapeHtml(carName)}</p>
     <table class="app-calc-table">
       <tr><td>${t("rental.calc.rate")}</td><td>${formatMoney(price.rate, "MNT")} / ${unit}</td></tr>
       <tr><td>${t("rental.calc.period")}</td><td>${price.quantity} ${unit}</td></tr>
@@ -79,8 +82,23 @@ function updateRentalResult(rentals) {
       <tr><td>${t("rental.calc.driverFee")}</td><td>${formatMoney(price.driverFee, "MNT")}</td></tr>
     </table>
     <p class="app-calc-total"><span>${t("rental.calc.total")}</span><strong>${formatMoney(price.total, "MNT")}</strong></p>
+    <button type="button" class="button is-primary is-fullwidth mt-3" id="rentRequestBtn">
+      <span class="icon"><i class="fas fa-file-signature"></i></span>
+      <span>${t("booking.submitRental")}</span>
+    </button>
     <p class="app-demo-note"><i class="fas fa-circle-info"></i> ${t("rental.calc.demoNote")}</p>
   `;
+
+  document.getElementById("rentRequestBtn")?.addEventListener("click", () => {
+    openRentalRequest({
+      rentalId: rental.rental_id,
+      carName,
+      plan,
+      quantity: price.quantity,
+      total: price.total,
+      summary,
+    });
+  });
 }
 
 export function bindRentalCalculator(rentals) {
@@ -89,5 +107,5 @@ export function bindRentalCalculator(rentals) {
 
   form.addEventListener("input", () => updateRentalResult(rentals));
   form.addEventListener("change", () => updateRentalResult(rentals));
-  updateRentalResult(rentals); // анхны тооцоо
+  updateRentalResult(rentals);
 }

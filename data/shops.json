@@ -3,67 +3,66 @@
     "shop_id": "SH-01",
     "name": "Баянзүрх авто сервис",
     "district": "bayanzurkh",
+    "address": "Улаанбаатар, Баянзүрх дүүрэг, 13-р хороо, Энхтайваны өргөн чөлөө 45",
+    "phone": "9911-2201",
     "hours": "09:00–19:00",
-    "services": [
-      "diagnostics",
-      "engine",
-      "tires",
-      "oil"
-    ]
+    "lat": 47.9212,
+    "lng": 106.9835,
+    "services": ["diagnostics", "engine", "tires", "oil"]
   },
   {
     "shop_id": "SH-02",
     "name": "Сүхбаатар авто засвар",
     "district": "sukhbaatar",
+    "address": "Улаанбаатар, Сүхбаатар дүүрэг, 1-р хороо, Сөүлийн гудамж 12",
+    "phone": "9911-3302",
     "hours": "09:00–18:00",
-    "services": [
-      "diagnostics",
-      "electrical",
-      "oil"
-    ]
+    "lat": 47.9205,
+    "lng": 106.9170,
+    "services": ["diagnostics", "electrical", "oil"]
   },
   {
     "shop_id": "SH-03",
     "name": "Хан-Уул кузов, будгийн төв",
     "district": "khanuul",
+    "address": "Улаанбаатар, Хан-Уул дүүрэг, 15-р хороо, Чингисийн өргөн чөлөө 88",
+    "phone": "9911-4403",
     "hours": "10:00–19:00",
-    "services": [
-      "body",
-      "tires"
-    ]
+    "lat": 47.8860,
+    "lng": 106.9050,
+    "services": ["body", "tires"]
   },
   {
     "shop_id": "SH-04",
     "name": "Сонгинохайрхан дугуй, тоормос",
     "district": "songinokhairkhan",
+    "address": "Улаанбаатар, Сонгинохайрхан дүүрэг, 20-р хороо, Өнөр хороолол",
+    "phone": "9911-5504",
     "hours": "08:00–20:00",
-    "services": [
-      "tires",
-      "engine"
-    ]
+    "lat": 47.9100,
+    "lng": 106.8000,
+    "services": ["tires", "engine"]
   },
   {
     "shop_id": "SH-05",
     "name": "Чингэлтэй цахилгаан оношилгоо",
     "district": "chingeltei",
+    "address": "Улаанбаатар, Чингэлтэй дүүрэг, 5-р хороо, Их тойруу 21",
+    "phone": "9911-6605",
     "hours": "09:00–18:00",
-    "services": [
-      "electrical",
-      "diagnostics"
-    ]
+    "lat": 47.9300,
+    "lng": 106.9000,
+    "services": ["electrical", "diagnostics"]
   },
   {
     "shop_id": "SH-06",
     "name": "Баянгол бүрэн засвар",
     "district": "bayangol",
+    "address": "Улаанбаатар, Баянгол дүүрэг, 10-р хороо, Нарны зам 7",
+    "phone": "9911-7706",
     "hours": "08:00–21:00",
-    "services": [
-      "diagnostics",
-      "engine",
-      "tires",
-      "body",
-      "electrical",
-      "oil"
-    ]
+    "lat": 47.9150,
+    "lng": 106.8700,
+    "services": ["diagnostics", "engine", "tires", "body", "electrical", "oil"]
   }
 ]

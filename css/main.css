@@ -23388,3 +23388,49 @@ body {
   cursor: pointer;
   border: none;
 }
+
+/* ---- Booking modal & shop maps ---- */
+.app-booking-modal {
+  z-index: 1300;
+}
+.app-booking-modal .modal-card {
+  width: min(560px, 94vw);
+}
+.app-booking-modal .modal-card-body {
+  max-height: 70vh;
+  overflow-y: auto;
+}
+.app-shop-map {
+  margin: 0.8rem 0 1rem;
+  border-radius: 10px;
+  overflow: hidden;
+  border: 1px solid #e5e9f2;
+  background: #f1f5f9;
+}
+.app-shop-map iframe {
+  display: block;
+  width: 100%;
+  height: 160px;
+  border: 0;
+}
+.app-map-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  padding: 0.4rem 0.7rem;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: #ff6b1a;
+}
+.app-map-link:hover {
+  color: #e05a10;
+}
+.app-shop-card .button {
+  margin-top: 0.3rem;
+}
+.app-calc-result .button.is-fullwidth {
+  margin-top: 0.8rem;
+}
+.order-request-btn {
+  white-space: nowrap;
+}
