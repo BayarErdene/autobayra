@@ -1,0 +1,69 @@
+[
+  {
+    "shop_id": "SH-01",
+    "name": "Баянзүрх авто сервис",
+    "district": "bayanzurkh",
+    "hours": "09:00–19:00",
+    "services": [
+      "diagnostics",
+      "engine",
+      "tires",
+      "oil"
+    ]
+  },
+  {
+    "shop_id": "SH-02",
+    "name": "Сүхбаатар авто засвар",
+    "district": "sukhbaatar",
+    "hours": "09:00–18:00",
+    "services": [
+      "diagnostics",
+      "electrical",
+      "oil"
+    ]
+  },
+  {
+    "shop_id": "SH-03",
+    "name": "Хан-Уул кузов, будгийн төв",
+    "district": "khanuul",
+    "hours": "10:00–19:00",
+    "services": [
+      "body",
+      "tires"
+    ]
+  },
+  {
+    "shop_id": "SH-04",
+    "name": "Сонгинохайрхан дугуй, тоормос",
+    "district": "songinokhairkhan",
+    "hours": "08:00–20:00",
+    "services": [
+      "tires",
+      "engine"
+    ]
+  },
+  {
+    "shop_id": "SH-05",
+    "name": "Чингэлтэй цахилгаан оношилгоо",
+    "district": "chingeltei",
+    "hours": "09:00–18:00",
+    "services": [
+      "electrical",
+      "diagnostics"
+    ]
+  },
+  {
+    "shop_id": "SH-06",
+    "name": "Баянгол бүрэн засвар",
+    "district": "bayangol",
+    "hours": "08:00–21:00",
+    "services": [
+      "diagnostics",
+      "engine",
+      "tires",
+      "body",
+      "electrical",
+      "oil"
+    ]
+  }
+]

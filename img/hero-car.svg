@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 800" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.5" stop-color="#2b3a67"/>
+      <stop offset="0.82" stop-color="#ff8a3d"/>
+      <stop offset="1" stop-color="#ffc27a"/>
+    </linearGradient>
+    <linearGradient id="body" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#b6c2d3"/>
+    </linearGradient>
+    <linearGradient id="glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3b4a6b"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#fff3c4" stop-opacity="0.65"/>
+      <stop offset="1" stop-color="#fff3c4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#1b2340"/>
+      <stop offset="1" stop-color="#0a0f1e"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="800" fill="url(#sky)"/>
+  <g fill="#fff" opacity="0.8">
+    <circle cx="140" cy="80" r="2"/><circle cx="420" cy="140" r="1.6"/><circle cx="700" cy="60" r="2"/>
+    <circle cx="980" cy="120" r="1.6"/><circle cx="1260" cy="70" r="2"/><circle cx="1500" cy="150" r="1.8"/>
+    <circle cx="300" cy="230" r="1.4"/><circle cx="860" cy="210" r="1.4"/>
+  </g>
+  <circle cx="1030" cy="478" r="130" fill="#ffd9a0" opacity="0.95"/>
+  <polygon points="0,540 190,420 370,520 560,400 790,530 990,440 1210,540 1410,430 1600,520 1600,800 0,800" fill="#1d2b52" opacity="0.95"/>
+  <polygon points="0,600 250,510 470,590 710,500 950,600 1190,520 1410,600 1600,550 1600,800 0,800" fill="#121c38"/>
+  <rect y="610" width="1600" height="190" fill="#0d1530"/>
+  <polygon points="0,690 1600,660 1600,800 0,800" fill="url(#road)"/>
+  <g stroke="#f5c98a" stroke-width="6" stroke-dasharray="70 50" opacity="0.7">
+    <line x1="0" y1="745" x2="1600" y2="725"/>
+  </g>
+  <!-- car -->
+  <g transform="translate(800 318)">
+    <ellipse cx="385" cy="262" rx="370" ry="18" fill="#000" opacity="0.4"/>
+    <polygon points="740,186 1130,140 1130,250" fill="url(#beam)"/>
+    <path d="M20 190 C20 170 40 160 70 156 L150 150 C180 100 220 70 280 62 L470 62 C530 66 575 100 610 150 L690 158 C730 164 745 180 745 200 L745 222 C745 236 735 244 720 244 L45 244 C28 244 20 236 20 222 Z" fill="url(#body)"/>
+    <path d="M170 148 C198 108 235 86 285 80 L355 80 L355 148 Z" fill="url(#glass)"/>
+    <path d="M375 80 L470 80 C512 84 545 108 572 148 L375 148 Z" fill="url(#glass)"/>
+    <line x1="365" y1="80" x2="365" y2="244" stroke="#94a3b8" stroke-width="3"/>
+    <path d="M30 214 L735 214" stroke="#ff6b1a" stroke-width="7" fill="none"/>
+    <rect x="22" y="176" width="10" height="24" rx="3" fill="#ef4444"/>
+    <ellipse cx="726" cy="184" rx="18" ry="9" fill="#fff7d6"/>
+    <rect x="388" y="168" width="34" height="7" rx="3" fill="#64748b"/>
+    <circle cx="150" cy="244" r="64" fill="#0b1220"/>
+    <circle cx="600" cy="244" r="64" fill="#0b1220"/>
+    <g>
+      <circle cx="150" cy="244" r="52" fill="#111827"/><circle cx="150" cy="244" r="32" fill="#d5dde8"/><circle cx="150" cy="244" r="10" fill="#334155"/>
+      <circle cx="600" cy="244" r="52" fill="#111827"/><circle cx="600" cy="244" r="32" fill="#d5dde8"/><circle cx="600" cy="244" r="10" fill="#334155"/>
+    </g>
+    <g stroke="#334155" stroke-width="4">
+      <line x1="150" y1="216" x2="150" y2="272"/><line x1="122" y1="244" x2="178" y2="244"/>
+      <line x1="600" y1="216" x2="600" y2="272"/><line x1="572" y1="244" x2="628" y2="244"/>
+    </g>
+  </g>
+</svg>

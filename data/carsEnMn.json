@@ -1,0 +1,618 @@
+[
+  {
+    "car_id": "JP-0001",
+    "brand": {
+      "en": "Toyota",
+      "mn": "Тоёота",
+      "ru": "Toyota"
+    },
+    "model": {
+      "en": "Prius",
+      "mn": "Prius",
+      "ru": "Prius"
+    },
+    "year": 2018,
+    "origin": {
+      "en": "Japan",
+      "mn": "Япон",
+      "ru": "Япония"
+    },
+    "body_type": {
+      "en": "Hatchback",
+      "mn": "Хэчбэк",
+      "ru": "Хэтчбек"
+    },
+    "fuel": {
+      "en": "Hybrid",
+      "mn": "Гибрид",
+      "ru": "Гибрид"
+    },
+    "engine_cc": 1800,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "FWD",
+    "mileage_km": 62000,
+    "color": {
+      "en": "White",
+      "mn": "Цагаан",
+      "ru": "Белый"
+    },
+    "seats": 5,
+    "price_usd": 9800
+  },
+  {
+    "car_id": "JP-0002",
+    "brand": {
+      "en": "Toyota",
+      "mn": "Тоёота",
+      "ru": "Toyota"
+    },
+    "model": {
+      "en": "Land Cruiser Prado",
+      "mn": "Land Cruiser Prado",
+      "ru": "Land Cruiser Prado"
+    },
+    "year": 2016,
+    "origin": {
+      "en": "Japan",
+      "mn": "Япон",
+      "ru": "Япония"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Diesel",
+      "mn": "Дизель",
+      "ru": "Дизель"
+    },
+    "engine_cc": 2800,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "4WD",
+    "mileage_km": 88000,
+    "color": {
+      "en": "Black",
+      "mn": "Хар",
+      "ru": "Чёрный"
+    },
+    "seats": 7,
+    "price_usd": 27500
+  },
+  {
+    "car_id": "JP-0003",
+    "brand": {
+      "en": "Nissan",
+      "mn": "Ниссан",
+      "ru": "Nissan"
+    },
+    "model": {
+      "en": "X-Trail",
+      "mn": "X-Trail",
+      "ru": "X-Trail"
+    },
+    "year": 2017,
+    "origin": {
+      "en": "Japan",
+      "mn": "Япон",
+      "ru": "Япония"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 2000,
+    "transmission": {
+      "en": "CVT",
+      "mn": "Вариатор (CVT)",
+      "ru": "Вариатор"
+    },
+    "drive": "4WD",
+    "mileage_km": 71000,
+    "color": {
+      "en": "Silver",
+      "mn": "Мөнгөлөг",
+      "ru": "Серебристый"
+    },
+    "seats": 5,
+    "price_usd": 11200
+  },
+  {
+    "car_id": "JP-0004",
+    "brand": {
+      "en": "Honda",
+      "mn": "Хонда",
+      "ru": "Honda"
+    },
+    "model": {
+      "en": "Fit",
+      "mn": "Fit",
+      "ru": "Fit"
+    },
+    "year": 2019,
+    "origin": {
+      "en": "Japan",
+      "mn": "Япон",
+      "ru": "Япония"
+    },
+    "body_type": {
+      "en": "Hatchback",
+      "mn": "Хэчбэк",
+      "ru": "Хэтчбек"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 1300,
+    "transmission": {
+      "en": "CVT",
+      "mn": "Вариатор (CVT)",
+      "ru": "Вариатор"
+    },
+    "drive": "FWD",
+    "mileage_km": 38000,
+    "color": {
+      "en": "Blue",
+      "mn": "Цэнхэр",
+      "ru": "Синий"
+    },
+    "seats": 5,
+    "price_usd": 7900
+  },
+  {
+    "car_id": "JP-0005",
+    "brand": {
+      "en": "Toyota",
+      "mn": "Тоёота",
+      "ru": "Toyota"
+    },
+    "model": {
+      "en": "Hilux",
+      "mn": "Hilux",
+      "ru": "Hilux"
+    },
+    "year": 2019,
+    "origin": {
+      "en": "Japan",
+      "mn": "Япон",
+      "ru": "Япония"
+    },
+    "body_type": {
+      "en": "Pickup",
+      "mn": "Пикап",
+      "ru": "Пикап"
+    },
+    "fuel": {
+      "en": "Diesel",
+      "mn": "Дизель",
+      "ru": "Дизель"
+    },
+    "engine_cc": 2400,
+    "transmission": {
+      "en": "Manual",
+      "mn": "Механик",
+      "ru": "Механика"
+    },
+    "drive": "4WD",
+    "mileage_km": 54000,
+    "color": {
+      "en": "White",
+      "mn": "Цагаан",
+      "ru": "Белый"
+    },
+    "seats": 5,
+    "price_usd": 21800
+  },
+  {
+    "car_id": "KR-0001",
+    "brand": {
+      "en": "Hyundai",
+      "mn": "Хёндай",
+      "ru": "Hyundai"
+    },
+    "model": {
+      "en": "Sonata",
+      "mn": "Sonata",
+      "ru": "Sonata"
+    },
+    "year": 2019,
+    "origin": {
+      "en": "South Korea",
+      "mn": "Өмнөд Солонгос",
+      "ru": "South Korea"
+    },
+    "body_type": {
+      "en": "Sedan",
+      "mn": "Седан",
+      "ru": "Седан"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 2000,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "FWD",
+    "mileage_km": 47000,
+    "color": {
+      "en": "Gray",
+      "mn": "Саарал",
+      "ru": "Серый"
+    },
+    "seats": 5,
+    "price_usd": 12300
+  },
+  {
+    "car_id": "KR-0002",
+    "brand": {
+      "en": "Kia",
+      "mn": "Киа",
+      "ru": "Kia"
+    },
+    "model": {
+      "en": "Sportage",
+      "mn": "Sportage",
+      "ru": "Sportage"
+    },
+    "year": 2018,
+    "origin": {
+      "en": "South Korea",
+      "mn": "Өмнөд Солонгос",
+      "ru": "South Korea"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Diesel",
+      "mn": "Дизель",
+      "ru": "Дизель"
+    },
+    "engine_cc": 2000,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "4WD",
+    "mileage_km": 66000,
+    "color": {
+      "en": "Black",
+      "mn": "Хар",
+      "ru": "Чёрный"
+    },
+    "seats": 5,
+    "price_usd": 13400
+  },
+  {
+    "car_id": "KR-0003",
+    "brand": {
+      "en": "Hyundai",
+      "mn": "Хёндай",
+      "ru": "Hyundai"
+    },
+    "model": {
+      "en": "Porter II",
+      "mn": "Porter II",
+      "ru": "Porter II"
+    },
+    "year": 2018,
+    "origin": {
+      "en": "South Korea",
+      "mn": "Өмнөд Солонгос",
+      "ru": "South Korea"
+    },
+    "body_type": {
+      "en": "Pickup",
+      "mn": "Пикап",
+      "ru": "Пикап"
+    },
+    "fuel": {
+      "en": "Diesel",
+      "mn": "Дизель",
+      "ru": "Дизель"
+    },
+    "engine_cc": 2500,
+    "transmission": {
+      "en": "Manual",
+      "mn": "Механик",
+      "ru": "Механика"
+    },
+    "drive": "RWD",
+    "mileage_km": 73000,
+    "color": {
+      "en": "White",
+      "mn": "Цагаан",
+      "ru": "Белый"
+    },
+    "seats": 3,
+    "price_usd": 10900
+  },
+  {
+    "car_id": "KR-0004",
+    "brand": {
+      "en": "Kia",
+      "mn": "Киа",
+      "ru": "Kia"
+    },
+    "model": {
+      "en": "K5",
+      "mn": "K5",
+      "ru": "K5"
+    },
+    "year": 2020,
+    "origin": {
+      "en": "South Korea",
+      "mn": "Өмнөд Солонгос",
+      "ru": "South Korea"
+    },
+    "body_type": {
+      "en": "Sedan",
+      "mn": "Седан",
+      "ru": "Седан"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 2000,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "FWD",
+    "mileage_km": 29000,
+    "color": {
+      "en": "White",
+      "mn": "Цагаан",
+      "ru": "Белый"
+    },
+    "seats": 5,
+    "price_usd": 15600
+  },
+  {
+    "car_id": "KR-0005",
+    "brand": {
+      "en": "Hyundai",
+      "mn": "Хёндай",
+      "ru": "Hyundai"
+    },
+    "model": {
+      "en": "Ioniq 5",
+      "mn": "Ioniq 5",
+      "ru": "Ioniq 5"
+    },
+    "year": 2022,
+    "origin": {
+      "en": "South Korea",
+      "mn": "Өмнөд Солонгос",
+      "ru": "South Korea"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Electric",
+      "mn": "Цахилгаан",
+      "ru": "Электро"
+    },
+    "engine_cc": null,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "AWD",
+    "mileage_km": 18000,
+    "color": {
+      "en": "Silver",
+      "mn": "Мөнгөлөг",
+      "ru": "Серебристый"
+    },
+    "seats": 5,
+    "price_usd": 27800
+  },
+  {
+    "car_id": "CN-0001",
+    "brand": {
+      "en": "BYD",
+      "mn": "БАЙДИ",
+      "ru": "BYD"
+    },
+    "model": {
+      "en": "Han EV",
+      "mn": "Han EV",
+      "ru": "Han EV"
+    },
+    "year": 2022,
+    "origin": {
+      "en": "China",
+      "mn": "Хятад",
+      "ru": "Китай"
+    },
+    "body_type": {
+      "en": "Sedan",
+      "mn": "Седан",
+      "ru": "Седан"
+    },
+    "fuel": {
+      "en": "Electric",
+      "mn": "Цахилгаан",
+      "ru": "Электро"
+    },
+    "engine_cc": null,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "AWD",
+    "mileage_km": 15000,
+    "color": {
+      "en": "Black",
+      "mn": "Хар",
+      "ru": "Чёрный"
+    },
+    "seats": 5,
+    "price_usd": 21500
+  },
+  {
+    "car_id": "CN-0002",
+    "brand": {
+      "en": "Chery",
+      "mn": "Чери",
+      "ru": "Chery"
+    },
+    "model": {
+      "en": "Tiggo 7 Pro",
+      "mn": "Tiggo 7 Pro",
+      "ru": "Tiggo 7 Pro"
+    },
+    "year": 2021,
+    "origin": {
+      "en": "China",
+      "mn": "Хятад",
+      "ru": "Китай"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 1500,
+    "transmission": {
+      "en": "CVT",
+      "mn": "Вариатор (CVT)",
+      "ru": "Вариатор"
+    },
+    "drive": "FWD",
+    "mileage_km": 22000,
+    "color": {
+      "en": "Red",
+      "mn": "Улаан",
+      "ru": "Красный"
+    },
+    "seats": 5,
+    "price_usd": 12900
+  },
+  {
+    "car_id": "CN-0003",
+    "brand": {
+      "en": "Geely",
+      "mn": "Жили",
+      "ru": "Geely"
+    },
+    "model": {
+      "en": "Coolray",
+      "mn": "Coolray",
+      "ru": "Coolray"
+    },
+    "year": 2021,
+    "origin": {
+      "en": "China",
+      "mn": "Хятад",
+      "ru": "Китай"
+    },
+    "body_type": {
+      "en": "SUV",
+      "mn": "Жийп (SUV)",
+      "ru": "Внедорожник"
+    },
+    "fuel": {
+      "en": "Petrol",
+      "mn": "Бензин",
+      "ru": "Бензин"
+    },
+    "engine_cc": 1500,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "FWD",
+    "mileage_km": 26000,
+    "color": {
+      "en": "White",
+      "mn": "Цагаан",
+      "ru": "Белый"
+    },
+    "seats": 5,
+    "price_usd": 11800
+  },
+  {
+    "car_id": "CN-0004",
+    "brand": {
+      "en": "Great Wall",
+      "mn": "Грейт Уолл",
+      "ru": "Great Wall"
+    },
+    "model": {
+      "en": "Poer",
+      "mn": "Poer",
+      "ru": "Poer"
+    },
+    "year": 2021,
+    "origin": {
+      "en": "China",
+      "mn": "Хятад",
+      "ru": "Китай"
+    },
+    "body_type": {
+      "en": "Pickup",
+      "mn": "Пикап",
+      "ru": "Пикап"
+    },
+    "fuel": {
+      "en": "Diesel",
+      "mn": "Дизель",
+      "ru": "Дизель"
+    },
+    "engine_cc": 2000,
+    "transmission": {
+      "en": "Automatic",
+      "mn": "Автомат",
+      "ru": "Автомат"
+    },
+    "drive": "4WD",
+    "mileage_km": 31000,
+    "color": {
+      "en": "Gray",
+      "mn": "Саарал",
+      "ru": "Серый"
+    },
+    "seats": 5,
+    "price_usd": 17900
+  }
+]
